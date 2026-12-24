@@ -1,70 +1,21 @@
-# Getting Started with Create React App
+# React Portfolio and Node.js API — Historical Reference
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**React · Express · MySQL · JavaScript**
 
-## Available Scripts
+This historical project includes a React portfolio frontend and separate Express API for contact forms and user-access modules. It is distinct from the maintained portfolio in the active account's `final` repository.
 
-In the project directory, you can run:
+| Path | Purpose |
+| --- | --- |
+| [Shivaraj-porfolio/my-portfolio](Shivaraj-porfolio/my-portfolio) | React frontend and components |
+| [Shivaraj-porfolio/PortfolioAPis](Shivaraj-porfolio/PortfolioAPis) | Express server, routes, service layer and database access |
+| [API environment template](Shivaraj-porfolio/PortfolioAPis/.env.example) | Configuration keys only |
 
-### `npm start`
+## Local evaluation
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Configure a disposable local database and new local credentials; do not reuse old configuration. Copy the API's `.env.example` to an untracked `.env`, set the database and application variables, and review dependency compatibility.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+The frontend and API have their own package files and `npm start` scripts. Use an isolated compatible Node.js environment and review the API route configuration and frontend endpoints before running. Database schema setup and end-to-end validation remain unverified.
 
-### `npm test`
+This is an archival project, not a production claim. Rotate any real historic exposed settings. The current checkout no longer includes the original local environment file, but this does not erase Git history.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Restored public fork of [the former account](https://github.com/shivarajkonnur45/shiva-portfolio). Original history and contributors remain intact.
